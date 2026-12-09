@@ -300,9 +300,9 @@ with tab_records:
 with tab_about:
     st.subheader("About This System")
     st.write(
-        "This system tracks the tools and instruments of the engineering laboratory, maong euli ang gamit paghuman ayaw gubaa palihog. "
+        "This system tracks the tools and instruments of the engineering laboratory. "
         "It records who borrowed a tool, when it was borrowed, and whether it is "
-        "Available, Borrowed, or Damaged."
+        "Available, Borrowed, or Damaged, maong euli ang gamit paghuman ayaw gubaa palihog."
     )
     st.subheader("Among grupo")
     st.write("**UI/UX & Layout Lead:** (Dave Budionganon)")
