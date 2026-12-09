@@ -300,12 +300,12 @@ with tab_records:
 with tab_about:
     st.subheader("About This System")
     st.write(
-        "This system tracks the tools and instruments of the engineering laboratory. "
+        "This system tracks the tools and instruments of the engineering laboratory, maong euli ang gamit paghuman ayaw gubaa palihog. "
         "It records who borrowed a tool, when it was borrowed, and whether it is "
         "Available, Borrowed, or Damaged."
     )
-    st.subheader("Team Members")
-    st.write("**UI/UX & Layout Lead:** (replace with name)")
-    st.write("**Logic & Core Programmer:** (replace with name)")
-    st.write("**Data, Deployment & QA Lead:** (replace with name)")
+    st.subheader("Among grupo")
+    st.write("**UI/UX & Layout Lead:** (Dave Budionganon)")
+    st.write("**Logic & Core Programmer:** (Gerald Romero)")
+    st.write("**Data, Deployment & QA Lead:** (Matthew Miguel Sugian)")
     st.caption("BES 212 - Computer Fundamentals and Programming")
