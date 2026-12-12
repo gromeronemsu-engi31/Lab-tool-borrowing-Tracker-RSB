@@ -154,10 +154,11 @@ def repair_tool(tool_id):
 
 
 def show_result(result):
-    """Show a green success box or a red error box."""
+    """Show a success or error box."""
     success, message = result
     if success:
-        st.success(message)
+        st.session_state.msg = message
+        st.rerun()
     else:
         st.error(message)
 
@@ -205,6 +206,8 @@ with tab_dash:
 # TAB 2: BORROW / RETURN (Logic and Core Programmer part)
 # =====================================================
 with tab_manage:
+    if "msg" in st.session_state:
+        st.success(st.session_state.pop("msg"))
     col_left, col_right = st.columns(2)
 
     with col_left:
