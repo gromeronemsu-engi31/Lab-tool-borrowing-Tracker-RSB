@@ -305,7 +305,7 @@ with tab_about:
         "Available, Borrowed, or Damaged, maong euli ang gamit paghuman ayaw gubaa palihog."
     )
     st.subheader("Among grupo")
-    st.write("**UI/UX & Layout Lead:** (Dave Budionganon)")
-    st.write("**Logic & Core Programmer:** (Gerald Romero)")
-    st.write("**Data, Deployment & QA Lead:** (Matthew Miguel Sugian)")
+    st.write("**UI/UX & Layout Lead:** Dave Budionganon")
+    st.write("**Logic & Core Programmer:** Gerald Romero")
+    st.write("**Data, Deployment & QA Lead:** Matthew Miguel Sugian")
     st.caption("BES 212 - Computer Fundamentals and Programming")
